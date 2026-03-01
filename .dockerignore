@@ -1,0 +1,11 @@
+**/target/
+**/.git/
+**/.idea/
+**/*.iml
+**/node_modules/
+**/.mvn/
+**/mvnw
+**/mvnw.cmd
+*.log
+.DS_Store
+temp_data/

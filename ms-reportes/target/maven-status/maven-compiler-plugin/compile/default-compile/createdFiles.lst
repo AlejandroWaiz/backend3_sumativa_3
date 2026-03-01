@@ -1,0 +1,10 @@
+cl\duoc\finanzas\reportes\domain\MovimientoEvent.class
+cl\duoc\finanzas\reportes\MsReportesApplication.class
+cl\duoc\finanzas\reportes\infra\WebClientConfig.class
+cl\duoc\finanzas\reportes\domain\ReporteSummary.class
+cl\duoc\finanzas\reportes\infra\MovimientoEventListener.class
+cl\duoc\finanzas\reportes\api\ReportesController.class
+cl\duoc\finanzas\reportes\config\BeansConfig.class
+cl\duoc\finanzas\reportes\config\SecurityConfig.class
+cl\duoc\finanzas\reportes\infra\KafkaConsumerConfig.class
+cl\duoc\finanzas\reportes\service\EnrichmentService.class

@@ -1,0 +1,10 @@
+C:\Users\Aleja\Desktop\Programacion\Estudios\DUOC\Backend 3\Sumativa 3\ms-reportes\src\main\java\cl\duoc\finanzas\reportes\api\ReportesController.java
+C:\Users\Aleja\Desktop\Programacion\Estudios\DUOC\Backend 3\Sumativa 3\ms-reportes\src\main\java\cl\duoc\finanzas\reportes\config\BeansConfig.java
+C:\Users\Aleja\Desktop\Programacion\Estudios\DUOC\Backend 3\Sumativa 3\ms-reportes\src\main\java\cl\duoc\finanzas\reportes\config\SecurityConfig.java
+C:\Users\Aleja\Desktop\Programacion\Estudios\DUOC\Backend 3\Sumativa 3\ms-reportes\src\main\java\cl\duoc\finanzas\reportes\domain\MovimientoEvent.java
+C:\Users\Aleja\Desktop\Programacion\Estudios\DUOC\Backend 3\Sumativa 3\ms-reportes\src\main\java\cl\duoc\finanzas\reportes\domain\ReporteSummary.java
+C:\Users\Aleja\Desktop\Programacion\Estudios\DUOC\Backend 3\Sumativa 3\ms-reportes\src\main\java\cl\duoc\finanzas\reportes\infra\KafkaConsumerConfig.java
+C:\Users\Aleja\Desktop\Programacion\Estudios\DUOC\Backend 3\Sumativa 3\ms-reportes\src\main\java\cl\duoc\finanzas\reportes\infra\MovimientoEventListener.java
+C:\Users\Aleja\Desktop\Programacion\Estudios\DUOC\Backend 3\Sumativa 3\ms-reportes\src\main\java\cl\duoc\finanzas\reportes\infra\WebClientConfig.java
+C:\Users\Aleja\Desktop\Programacion\Estudios\DUOC\Backend 3\Sumativa 3\ms-reportes\src\main\java\cl\duoc\finanzas\reportes\MsReportesApplication.java
+C:\Users\Aleja\Desktop\Programacion\Estudios\DUOC\Backend 3\Sumativa 3\ms-reportes\src\main\java\cl\duoc\finanzas\reportes\service\EnrichmentService.java

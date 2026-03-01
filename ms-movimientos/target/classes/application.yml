@@ -1,0 +1,33 @@
+server:
+  port: 0
+
+spring:
+  application:
+    name: ms-movimientos
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:kafka:9092}
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          jwk-set-uri: ${OAUTH2_JWK_URI:http://keycloak:8080/realms/finanzas-abc/protocol/openid-connect/certs}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_SERVER_URL:http://eureka-server:8761/eureka}
+
+app:
+  data-path: ${DATA_PATH:/data}
+  movimientos-file: ${MOVIMIENTOS_FILE:semana_1/movimientos_financieros_diarios.csv}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+logging:
+  level:
+    root: INFO
+

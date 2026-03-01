@@ -1,0 +1,8 @@
+cl\duoc\finanzas\movimientos\api\MovimientoDto.class
+cl\duoc\finanzas\movimientos\domain\Movimiento.class
+cl\duoc\finanzas\movimientos\infra\KafkaConfig.class
+cl\duoc\finanzas\movimientos\MsMovimientosApplication.class
+cl\duoc\finanzas\movimientos\config\SecurityConfig.class
+cl\duoc\finanzas\movimientos\infra\CsvMovimientoLoader.class
+cl\duoc\finanzas\movimientos\api\MovimientoController$MovementEvent.class
+cl\duoc\finanzas\movimientos\api\MovimientoController.class

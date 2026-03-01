@@ -1,0 +1,5 @@
+cl\duoc\finanzas\estados\infra\CsvEstadosLoader.class
+cl\duoc\finanzas\estados\api\EstadosController.class
+cl\duoc\finanzas\estados\config\SecurityConfig.class
+cl\duoc\finanzas\estados\domain\EstadoFinancieroAnual.class
+cl\duoc\finanzas\estados\MsEstadosApplication.class

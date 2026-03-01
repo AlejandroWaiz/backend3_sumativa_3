@@ -1,0 +1,6 @@
+cl\duoc\finanzas\intereses\api\InteresesController.class
+cl\duoc\finanzas\intereses\domain\InteresTrimestral.class
+cl\duoc\finanzas\intereses\infra\CsvInteresesLoader.class
+cl\duoc\finanzas\intereses\MsInteresesApplication.class
+cl\duoc\finanzas\intereses\api\InteresDto.class
+cl\duoc\finanzas\intereses\config\SecurityConfig.class

@@ -1,0 +1,54 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  main:
+    web-application-type: reactive
+  cloud:
+    discovery:
+      enabled: true
+    gateway:
+      routes:
+        - id: ms-movimientos
+          uri: lb://MS-MOVIMIENTOS
+          predicates:
+            - Path=/api/movimientos/**
+        - id: ms-intereses
+          uri: lb://MS-INTERESES
+          predicates:
+            - Path=/api/intereses/**
+        - id: ms-estados
+          uri: lb://MS-ESTADOS
+          predicates:
+            - Path=/api/estados/**
+        - id: ms-reportes
+          uri: lb://MS-REPORTES
+          predicates:
+            - Path=/api/reportes/**
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          jwk-set-uri: ${OAUTH2_JWK_URI:http://keycloak:8080/realms/finanzas-abc/protocol/openid-connect/certs}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_SERVER_URL:http://eureka-server:8761/eureka}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: when_authorized
+
+logging:
+  level:
+    org.springframework.cloud.gateway: INFO
+
